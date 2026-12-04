@@ -4,7 +4,7 @@
     <parent>
         <groupId>se.trixon.netbeans-platform</groupId>
         <artifactId>parent</artifactId>
-        <version>31</version>
+        <version>32</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
@@ -74,10 +74,6 @@
 
                 <!--EXCLUDE HTML-->
                 <exclusion>
-                    <groupId>org.netbeans.api</groupId>
-                    <artifactId>org-netbeans-api-htmlui</artifactId>
-                </exclusion>
-                <exclusion>
                     <groupId>org.netbeans.modules</groupId>
                     <artifactId>org-netbeans-modules-htmlui</artifactId>
                 </exclusion>
@@ -96,10 +92,6 @@
                 <exclusion>
                     <groupId>org.netbeans.html</groupId>
                     <artifactId>net.java.html.geo</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.netbeans.html</groupId>
-                    <artifactId>net.java.html.boot</artifactId>
                 </exclusion>
                 <exclusion>
                     <groupId>org.netbeans.html</groupId>
