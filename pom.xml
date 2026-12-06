@@ -235,63 +235,6 @@
                 <version>6.0.0</version>
             </dependency>
 
-            <!-- Trixon -->
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-util</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-assets-dictionaries</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-assets-graphics</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-core</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-fx</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-swing</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-swingfx</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-nbp-core</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-nbp</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-nbp-actions</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-nbp-actions-osx</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-
             <!--Other-->
             <dependency>
                 <groupId>com.dlsc.gemsfx</groupId>
