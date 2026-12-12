@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>se.trixon.netbeans-platform</groupId>
     <artifactId>parent</artifactId>
-    <version>32</version>
+    <version>32.0</version>
     <packaging>pom</packaging>
 
     <name>${project.groupId}:${project.artifactId}</name>
@@ -60,6 +60,16 @@
             <dependency>
                 <groupId>org.netbeans.external</groupId>
                 <artifactId>org-apache-commons-lang3</artifactId>
+                <version>${netbeans.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.netbeans.external</groupId>
+                <artifactId>org-apache-commons-codec</artifactId>
+                <version>${netbeans.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.netbeans.external</groupId>
+                <artifactId>org-apache-commons-logging</artifactId>
                 <version>${netbeans.version}</version>
             </dependency>
             <dependency>
